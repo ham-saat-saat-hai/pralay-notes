@@ -1,3 +1,5 @@
+UPDATE: We haven't been able to update the meeting notes anymore. Most work involves brainstorming details about game mechanics, world-building, etc., which is not easily captured in notes
+
 # About Pralay
 Pralay is a strategy-based video game focused on climate change awareness. The game is acts as a science communication tool to inspire behavioural changes regarding climate change. To achieve this, Pralay will combine engaging storytelling, innovative gameplay, and strategic decision-making.
 # Pralay's Website
